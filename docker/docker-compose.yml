@@ -1,7 +1,8 @@
 services:
   timelapse-gen:
     image: gusja/go-timelapse:v1.0 
-    container_name: timelapse_worker
+    container_name: timelapse-gen
+    restart: no
     env_file: 
       - .env
     volumes:
